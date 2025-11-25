@@ -1,0 +1,92 @@
+# ParetoGFlow Hyperparameter Configurations
+
+# Default Configuration
+default:
+  hidden_dim: 256
+  n_preferences: 20
+  n_neighbors: 3
+  learning_rate: 0.001
+  batch_size: 32
+  n_iterations: 1000
+  eval_interval: 100
+  max_tree_size: 50
+  beta_min: 0.1
+  beta_max: 10.0
+  dropout: 0.1
+  n_layers: 3
+
+# Quick Test Configuration (for verification)
+quick_test:
+  hidden_dim: 128
+  n_preferences: 5
+  n_neighbors: 2
+  learning_rate: 0.001
+  batch_size: 8
+  n_iterations: 200
+  eval_interval: 50
+  max_tree_size: 30
+  beta_min: 0.1
+  beta_max: 5.0
+  dropout: 0.1
+  n_layers: 2
+
+# Small Network Configuration
+small:
+  hidden_dim: 128
+  n_preferences: 10
+  n_neighbors: 2
+  learning_rate: 0.001
+  batch_size: 32
+  n_iterations: 1000
+  eval_interval: 100
+  max_tree_size: 50
+  beta_min: 0.1
+  beta_max: 10.0
+  dropout: 0.1
+  n_layers: 2
+
+# Large Network Configuration
+large:
+  hidden_dim: 512
+  n_preferences: 30
+  n_neighbors: 5
+  learning_rate: 0.0005
+  batch_size: 32
+  n_iterations: 1500
+  eval_interval: 100
+  max_tree_size: 100
+  beta_min: 0.1
+  beta_max: 15.0
+  dropout: 0.15
+  n_layers: 4
+
+# Ablation: No Energy Filter
+ablation_no_energy:
+  hidden_dim: 256
+  n_preferences: 20
+  n_neighbors: 3
+  learning_rate: 0.001
+  batch_size: 32
+  n_iterations: 1000
+  eval_interval: 100
+  max_tree_size: 50
+  beta_min: 0.0  # No energy filter
+  beta_max: 0.0  # No energy filter
+  dropout: 0.1
+  n_layers: 3
+
+# Real-World Log Configuration (larger capacity)
+real_world:
+  hidden_dim: 256
+  n_preferences: 20
+  n_neighbors: 3
+  learning_rate: 0.001
+  batch_size: 32
+  n_iterations: 2000
+  eval_interval: 200
+  max_tree_size: 100
+  beta_min: 0.1
+  beta_max: 10.0
+  dropout: 0.1
+  n_layers: 3
+
